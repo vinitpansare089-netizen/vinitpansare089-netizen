@@ -1,28 +1,23 @@
-<!-- ===================================================== -->
-<!--          TRINOVOUS // FUTURE INTELLIGENCE LAB         -->
-<!-- ===================================================== -->
+ <!-- ====================================================== -->
+<!--             TRINOVOUS // AI TECHNOLOGY LAB             -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020024,35:090979,70:4B0082,100:00D4FF&text=VINIT%20PANSARE&fontSize=55&fontColor=00F5FF&fontAlignY=38&desc=TRINOVOUS%20%7C%20FUTURE%20INTELLIGENCE%20LAB&descSize=17&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020024,35:090979,70:4B0082,100:00D4FF&text=VINIT%20PANSARE&fontSize=55&fontColor=00F5FF&fontAlignY=36&desc=FOUNDER%20MINDSET%20%7C%20AI%20ENGINEER%20%7C%20BUILDER&descSize=16&descAlignY=57&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=700&color=00F5FF&center=true&vCenter=true&width=750&lines=%3E+INITIALIZING+TRINOVOUS...;%3E+AI%2FML+DEVELOPER;%3E+GENERATIVE+AI+%7C+RAG+SYSTEMS;%3E+PYTHON+%7C+MACHINE+LEARNING;%3E+BUILDING+INTELLIGENT+SYSTEMS" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=750&lines=AI%2FML+DEVELOPER;GENERATIVE+AI+%7C+RAG+SYSTEMS;PYTHON+%7C+MACHINE+LEARNING;BUILDING+THE+FUTURE+WITH+TRINOVOUS;THINK+BEYOND.+BUILD+INTELLIGENTLY." alt="Typing animation"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=vinitpansare089-netizen&label=PROFILE%20SCANS&color=00d4ff&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/vinitpansare089-netizen?label=NETWORK&style=for-the-badge&color=7B2FFF&logo=github" />
-
-<br/><br/>
-
 <a href="https://github.com/vinitpansare089-netizen">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE-0A0A0A?style=for-the-badge&logo=github&logoColor=00F5FF"/>
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://vinit-portfolio-theta.vercel.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-ACCESS-0A0A0A?style=for-the-badge&logo=vercel&logoColor=00F5FF"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-VISIT-00D4FF?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://huggingface.co/vinitpansare">
-<img src="https://img.shields.io/badge/HUGGING%20FACE-EXPLORE-0A0A0A?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/>
+<img src="https://img.shields.io/badge/HUGGING%20FACE-EXPLORE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
 </a>
 
 </div>
@@ -31,146 +26,222 @@
 
 <div align="center">
 
-## ◈ SYSTEM IDENTITY ◈
+## 🐍 CONTRIBUTION MATRIX
 
-<img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="300"/>
-
-**VINIT PANSARE // AI & MACHINE LEARNING DEVELOPER**
-
-*Engineering intelligent systems. Experimenting with emerging technologies. Turning ideas into working applications.*
+<img src="https://raw.githubusercontent.com/vinitpansare089-netizen/vinitpansare089-netizen/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
 
 </div>
 
-```yaml
-system:
-  name: "Vinit Pansare"
-  alias: "Trinovous"
-  role: "Aspiring AI/ML Engineer"
-  education: "MCA | Medi-Caps University"
+---
 
-  core_domains:
-    - Artificial Intelligence
-    - Machine Learning
-    - Generative AI
-    - Retrieval Augmented Generation
-    - Backend Engineering
+# ◈ 01 — SYSTEM IDENTITY
 
-  currently_exploring:
-    - Large Language Models
-    - LangChain
-    - LangGraph
-    - Agentic AI
+<img align="right" width="190" src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="Technology animation"/>
 
-  operating_principle: "Build > Experiment > Learn > Improve"
+Hi! I'm **Vinit Pansare**, an MCA student, aspiring AI/ML Engineer, and the person behind the vision of **Trinovous**.
+
+I am passionate about Artificial Intelligence, Machine Learning, Generative AI, and building intelligent applications that solve practical problems.
+
+I believe the future belongs to people who don't just use technology — they understand it, experiment with it, and build with it.
+
+```python
+developer = {
+    "name": "Vinit Pansare",
+    "brand": "Trinovous",
+    "education": "MCA | Medi-Caps University",
+    "focus": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Generative AI",
+        "RAG Systems",
+        "Backend Engineering"
+    ],
+    "currently_learning": [
+        "LLM Engineering",
+        "LangGraph",
+        "Agentic AI"
+    ],
+    "mindset": "Build. Experiment. Innovate."
+}
 ```
 
 ---
 
-## ⚡ TECHNOLOGY MATRIX
+# ◈ 02 — THE TRINOVOUS VISION
 
 <div align="center">
 
-### `01 // PROGRAMMING`
+<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:020024,50:312E81,100:00D4FF&text=TRINOVOUS&fontSize=42&fontColor=FFFFFF&animation=fadeIn"/>
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,mysql&theme=dark" />
+### BUILDING INTELLIGENCE. ENGINEERING TOMORROW.
 
-### `02 // ARTIFICIAL INTELLIGENCE`
+**An ambitious vision to build an AI-first technology company.**
 
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" />
+</div>
+
+### What is Trinovous?
+
+Trinovous is my long-term vision of creating an Artificial Intelligence company focused on developing intelligent products, AI-powered solutions, and next-generation technology.
+
+I don't want Trinovous to remain just a name or a collection of GitHub repositories.
+
+I want to build it into a technology company that creates useful AI products, solves real-world problems, and makes intelligent technology more accessible.
+
+### Our Mission
+
+To design, develop, and deliver practical AI systems that help individuals and businesses work smarter, make better decisions, and solve complex problems.
+
+### Our Long-Term Goals
+
+| Division | Vision |
+|---|---|
+| 🤖 Trinovous AI | Develop intelligent AI applications and products |
+| 🧠 Trinovous Research | Explore LLMs, RAG, agents, and emerging AI technologies |
+| ⚙️ Trinovous Automation | Build intelligent workflow and business automation systems |
+| 💻 Trinovous Labs | Experiment, prototype, and turn ideas into working products |
+| 🌐 Trinovous Solutions | Create AI-powered solutions for real-world business problems |
+
+### The Bigger Picture
+
+- Build original AI-powered products.
+- Develop intelligent assistants and autonomous workflows.
+- Create practical AI solutions for businesses.
+- Explore advanced LLM and agentic architectures.
+- Build a strong engineering team and research culture.
+- Grow Trinovous into an independent AI technology company.
+
+<blockquote>
+My ambition is not simply to work with AI. My ambition is to build a company that creates meaningful AI technology.
+</blockquote>
+
+---
+
+# ◈ 03 — TECHNOLOGY ARSENAL
+
+<div align="center">
+
+### PROGRAMMING
+
+<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark"/>
+
+### MACHINE LEARNING & DATA SCIENCE
+
+<img src="https://skillicons.dev/icons?i=sklearn&theme=dark"/>
+
+<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBOOST-EC6B23?style=for-the-badge&logoColor=white"/>
+
+### GENERATIVE AI & LLM ENGINEERING
 
 <img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/FAISS-005571?style=for-the-badge&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/FAISS-005571?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/HUGGING%20FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
 <img src="https://img.shields.io/badge/GROQ-000000?style=for-the-badge&logo=groq&logoColor=white"/>
+<img src="https://img.shields.io/badge/SENTENCE%20TRANSFORMERS-4285F4?style=for-the-badge&logoColor=white"/>
 
-### `03 // BACKEND & DATABASE`
+### BACKEND & DATABASE
 
-<img src="https://skillicons.dev/icons?i=fastapi,mongodb,flask&theme=dark" />
+<img src="https://skillicons.dev/icons?i=fastapi,mongodb,react&theme=dark"/>
 
-### `04 // ENGINEERING TOOLS`
+### TOOLS & DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,jupyter&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
 
 </div>
 
 ---
 
-## 🚀 PROJECTS // ACTIVE INTELLIGENCE
+# ◈ 04 — ENGINEERING PROJECTS
 
-<div align="center">
-
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="280"/>
-
-</div>
+*Ideas are interesting. Working implementations are better.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 PaapPunyaAI v2
+## 🧠 PaapPunyaAI v2
 
-<img src="https://img.shields.io/badge/PROJECT-01-00D4FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI%20PROJECT-RAG%20SYSTEM-00D4FF?style=flat-square"/>
 
-**KRISHNA-BASED RAG APPLICATION**
+**Krishna-Based Knowledge-Grounded AI**
 
 An AI application that retrieves relevant knowledge and generates grounded responses to real-life dilemmas.
 
-- Knowledge retrieval
+**Core concepts**
+- Document ingestion
 - Semantic embeddings
-- Context-grounded generation
-- Source-aware responses
+- FAISS vector search
+- Context-grounded LLM responses
+- Source-aware generation
 
 `Python` `LangChain` `FAISS` `Groq`
 
-[⟶ ACCESS SOURCE CODE](https://github.com/vinitpansare089-netizen/PaapPunyaAI_v2)
+[⟶ VIEW SOURCE CODE](https://github.com/vinitpansare089-netizen/PaapPunyaAI_v2)
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ ICMS
+## ⚙️ Intelligent Complaint Management System
 
-<img src="https://img.shields.io/badge/PROJECT-02-7B2FFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI%20PROJECT-NLP%20%26%20BERT-7B2FFF?style=flat-square"/>
 
-**INTELLIGENT COMPLAINT MANAGEMENT**
+**AI-Powered Complaint Processing**
 
-An AI-powered system designed to automate complaint analysis and management.
+An intelligent complaint management application designed to automate complaint analysis and improve administrative workflows.
 
+**Core concepts**
 - BERT-based classification
-- Priority and urgency prediction
+- Priority prediction
+- Urgency detection
 - Emotion analysis
 - Authority assignment
 
 `Python` `BERT` `FastAPI` `MongoDB` `React`
 
-[⟶ ACCESS SOURCE CODE](https://github.com/vinitpansare089-netizen/ICMS-Intelligent-Complaint-Management-System)
+[⟶ VIEW SOURCE CODE](https://github.com/vinitpansare089-netizen/ICMS-Intelligent-Complaint-Management-System)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📊 Trinovous Attrition Predictor
+## 📊 Trinovous Attrition Predictor
 
-<img src="https://img.shields.io/badge/PROJECT-03-00D4FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/ML%20PROJECT-XGBOOST-00D4FF?style=flat-square"/>
 
-**EMPLOYEE ATTRITION INTELLIGENCE**
+**Employee Attrition Prediction**
 
-A machine learning application predicting employee attrition using an XGBoost model.
+A machine learning application that predicts employee attrition using an XGBoost classification model.
+
+**Core concepts**
+- Data preprocessing
+- Feature engineering
+- Classification
+- Model evaluation
+- Prediction interface
 
 `Python` `XGBoost` `Pandas` `Scikit-learn`
 
-[⟶ LAUNCH LIVE DEMO](https://huggingface.co/spaces/vinitpansare/Trinovous-Attrition-Predictor)
+[⟶ TRY LIVE DEMO](https://huggingface.co/spaces/vinitpansare/Trinovous-Attrition-Predictor)
 
 </td>
 <td width="50%" valign="top">
 
-### 🔬 GenAI Engineering Journey
+## 🔬 GenAI Engineering Journey
 
-<img src="https://img.shields.io/badge/PROJECT-04-7B2FFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/LEARNING%20LAB-LLM%20ENGINEERING-7B2FFF?style=flat-square"/>
 
-**EXPERIMENTS & ENGINEERING**
+**Learning Through Implementation**
 
-A practical learning journey exploring LLM application development, embeddings, retrieval, vector databases, and prompt engineering.
+Exploring the engineering foundations of modern LLM applications.
+
+**Exploration areas**
+- Embeddings
+- Vector databases
+- Retrieval pipelines
+- Prompt engineering
+- LLM application development
 
 `Python` `LangChain` `FAISS` `Hugging Face`
 
@@ -182,70 +253,82 @@ A practical learning journey exploring LLM application development, embeddings, 
 
 ---
 
-## 📡 GITHUB TELEMETRY
+# ◈ 05 — CURRENT RESEARCH & LEARNING
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vinitpansare089-netizen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=7B2FFF&text_color=FFFFFF&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinitpansare089-netizen&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=FFFFFF" />
-
-<br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=vinitpansare089-netizen&theme=tokyonight&hide_border=true&background=050816&ring=00F5FF&fire=7B2FFF&currStreakLabel=00F5FF" />
+<img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="200" alt="Coding animation"/>
 
 </div>
 
----
+| Research Area | Current Focus |
+|---|---|
+| Generative AI | LLM application development |
+| RAG Engineering | Retrieval quality and grounding |
+| LangChain | Application pipelines and components |
+| LangGraph | Agentic workflows and state management |
+| Machine Learning | Model development and evaluation |
+| Backend Engineering | APIs and scalable application design |
 
-## 🐍 CONTRIBUTION MATRIX
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/vinitpansare089-netizen/vinitpansare089-netizen/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
-
-</div>
-
----
-
-## 🛰️ CURRENT MISSION
-
-<div align="center">
-
-<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="260"/>
-
-</div>
+### Current Mission
 
 ```text
-[01]  Strengthening Generative AI fundamentals
-[02]  Building practical RAG applications
-[03]  Exploring LangGraph and agentic workflows
-[04]  Improving backend engineering skills
-[05]  Building production-oriented AI projects
+[01] Strengthen AI/ML fundamentals
+[02] Build reliable RAG applications
+[03] Learn agentic AI architecture
+[04] Improve backend engineering
+[05] Develop real-world AI products
+[06] Build the foundation for Trinovous
 ```
 
 ---
 
-## 🌐 ESTABLISH CONNECTION
+# ◈ 06 — GITHUB TELEMETRY
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=600&lines=OPEN+TO+AI%2FML+ENGINEERING+OPPORTUNITIES;LET'S+BUILD+SOMETHING+INTELLIGENT" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vinitpansare089-netizen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=7B2FFF&text_color=FFFFFF&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinitpansare089-netizen&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=FFFFFF"/>
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=vinitpansare089-netizen&theme=tokyonight&hide_border=true&background=050816&ring=00F5FF&fire=7B2FFF&currStreakLabel=00F5FF"/>
+
+</div>
+
+---
+
+# ◈ 07 — CONNECT WITH ME
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=IDEAS%3F+LET'S+BUILD.;AI+OPPORTUNITIES%3F+LET'S+CONNECT.;THE+FUTURE+IS+BUILT+BY+BUILDERS."/>
+
+<br/>
+
+<a href="https://github.com/vinitpansare089-netizen">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 <a href="https://vinit-portfolio-theta.vercel.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-00D4FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-00D4FF?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-<a href="https://github.com/vinitpansare089-netizen">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github"/>
-</a>
+
 <a href="https://huggingface.co/vinitpansare">
-<img src="https://img.shields.io/badge/HUGGING_FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/HUGGING%20FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
 </a>
 
 <br/><br/>
 
-**TRINOVOUS // BUILDING INTELLIGENCE THROUGH ENGINEERING**
+**OPEN TO AI/ML & GENERATIVE AI ENGINEERING OPPORTUNITIES**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:4B0082,100:020024&height=130&section=footer"/>
+<br/>
+
+### TRINOVOUS
+
+**THINK BEYOND. BUILD INTELLIGENTLY.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:00D4FF,50:4B0082,100:020024&section=footer"/>
 
 </div>
